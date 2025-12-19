@@ -2,7 +2,7 @@ import { useState } from 'react';
 import axios from 'axios';
 import { Upload, Activity, Scissors, Brain, Play, CheckCircle } from 'lucide-react';
 
-const API_URL = "http://localhost:8000";
+const API_URL = "https://drag-drop-ml-pipeline.onrender.com";
 
 function App() {
   // State
